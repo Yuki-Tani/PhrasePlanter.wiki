@@ -1,4 +1,4 @@
-# Git hub credential
+# GitHub credential
 ## remove credential
 ```rm C:\Users\XXX\AppData\Local\GitCredentialManager\tenant.cache```
 ## login with personal access token
