@@ -11,3 +11,6 @@ https://docs.github.com/ja/authentication/keeping-your-account-and-data-secure/c
 https://docs.microsoft.com/ja-jp/windows/apps/get-started/?tabs=net-maui%2Ccpp-win32  
 https://docs.microsoft.com/ja-jp/windows/apps/winui/winui3/create-your-first-winui3-app  
 create .gitignore : https://github.com/github/gitignore/blob/main/VisualStudio.gitignore  
+
+# HTTP Access
+https://docs.microsoft.com/ja-jp/cpp/cloud/cloud-and-web-programming-in-visual-cpp?view=msvc-170
