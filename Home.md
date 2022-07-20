@@ -16,5 +16,6 @@ create .gitignore : https://github.com/github/gitignore/blob/main/VisualStudio.g
 https://docs.microsoft.com/ja-jp/cpp/cloud/cloud-and-web-programming-in-visual-cpp?view=msvc-170
 
 # HTML Parser
-http://lars.ruoff.free.fr/xmlcpp/  
+http://lars.ruoff.free.fr/xmlcpp/
+https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home  
 https://www.nuget.org/packages/libxml2/
