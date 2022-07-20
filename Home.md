@@ -16,6 +16,10 @@ create .gitignore : https://github.com/github/gitignore/blob/main/VisualStudio.g
 https://docs.microsoft.com/ja-jp/cpp/cloud/cloud-and-web-programming-in-visual-cpp?view=msvc-170
 
 # HTML Parser
+## libxml2
 http://lars.ruoff.free.fr/xmlcpp/
 https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home  
 https://www.nuget.org/packages/libxml2/
+## msxml6
+IntelliSense error on "import <msxml6.dll>" : cannot open source file ...tlh  
+https://hakase0274.hatenablog.com/entry/2019/06/17/222500
