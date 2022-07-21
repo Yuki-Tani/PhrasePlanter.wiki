@@ -22,4 +22,4 @@ https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
 https://www.nuget.org/packages/libxml2/
 ## msxml6
 IntelliSense error on "import <msxml6.dll>" : cannot open source file ...tlh  
-https://hakase0274.hatenablog.com/entry/2019/06/17/222500
+-> build once, then tlh will be created and error will be gone.
