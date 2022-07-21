@@ -26,3 +26,4 @@ IntelliSense error on "import <msxml6.dll>" : cannot open source file ...tlh
 https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ms765465(v=vs.85)?redirectedfrom=MSDN  
 https://docs.microsoft.com/ja-jp/dotnet/api/microsoft.office.interop.infopath.semitrust.ixmldomdocument?view=infopath-external  
 https://www.hiramine.com/programming/windows/msxmlloadxml.html  
+https://docs.microsoft.com/ja-jp/cpp/atl/reference/ccombstr-class?view=msvc-170#ccombstr  
