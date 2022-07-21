@@ -23,3 +23,4 @@ https://www.nuget.org/packages/libxml2/
 ## msxml6
 IntelliSense error on "import <msxml6.dll>" : cannot open source file ...tlh  
 -> build once, then tlh will be created and error will be gone.
+https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ms765465(v=vs.85)?redirectedfrom=MSDN
